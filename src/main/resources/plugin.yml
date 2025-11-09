@@ -1,0 +1,8 @@
+name: SimpleOnlineChecker
+version: '1.0'
+main: ru.absolute.simpleOnlineChecker.SimpleOnlineChecker
+api-version: '1.21'
+author: Absolute
+commands:
+  reload:
+    description: reload
